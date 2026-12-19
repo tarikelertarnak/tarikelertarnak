@@ -6,7 +6,7 @@
 
 🇬🇧 [English](README.en.md) · 🇹🇷 [Türkçe](README.tr.md) · 🇩🇪 [Deutsch](README.de.md)
 
-[![Followers](https://img.shields.io/github/followers/tarikelertarnak?label=Followers&style=social)](https://github.com/tarikelertarnak)
+[![Followers](https://img.shields.io/github/followers/tarikelertarnak?label=Followers&style=social)](https://github.com/tarikelertarnak?tab=followers)
 [![Portfolio](https://img.shields.io/badge/Portfolio-tarikelertarnak.pages.dev-1a5fb4?style=flat-square)](https://tarikelertarnak.pages.dev)
 
 </div>
@@ -68,6 +68,17 @@ See [all repositories](https://github.com/tarikelertarnak?tab=repositories) for 
 ## 🏆 Achievements
 
 [![Achievements](https://img.shields.io/badge/Achievements-Profile%20%E2%86%92-6f42c1?style=for-the-badge)](https://github.com/tarikelertarnak?tab=achievements)
+
+## 🤝 Pair Extraordinaire Progress
+
+| Level | Merged Co-author PRs | Status |
+|-------|---------------------|--------|
+| Start | 1 | ⬜ |
+| Bronze x2 | 10 | ⬜ |
+| Silver x3 | 24 | ⬜ |
+| **Gold x4** | **48** | 🎯 **Target** |
+
+*Goal: Gold x4 (48 merged co-author PRs) with [yeterliyas31](https://github.com/yeterliyas31).*
 
 ## 📊 GitHub stats
 
