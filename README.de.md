@@ -69,13 +69,6 @@ Weitere Projekte in [allen Repositories](https://github.com/tarikelertarnak?tab=
 
 [![Erfolge](https://img.shields.io/badge/Erfolge-Profil%20%E2%86%92-6f42c1?style=for-the-badge)](https://github.com/tarikelertarnak?tab=achievements)
 
-| Erfolg | Stufe | Fortschritt |
-|---|---|---|
-| 🦈 Pull Shark | Gold x4 | 1024+ gemergte PRs |
-| 💡 Galaxy Brain | Gold x4 | 32 akzeptierte Antworten |
-| 🏃 Quickdraw | Erreicht | — |
-| 🎯 YOLO | Erreicht | — |
-
 ## 📊 GitHub-Statistiken
 
 <p align="center">
