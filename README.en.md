@@ -22,6 +22,30 @@
 - 🌱 Learning something new every day
 - ⚡ Hobby: building my own tools from scratch
 
+## 📫 Social Media
+
+| Platform | Link |
+|---|---|
+| GitHub | [tarikelertarnak](https://github.com/tarikelertarnak) |
+| Instagram | [tarikeler_tarnak](https://www.instagram.com/tarikeler_tarnak/) |
+| LinkedIn | [Tarık Eler](https://www.linkedin.com/in/tar%C4%B1k-eler-238698394/) |
+| YouTube | [TARIKELER-TARNAK](https://www.youtube.com/channel/UCuyBHNFeTvBkZryFRfk4CQg) |
+| Discord Grup | [Tarnak](https://discord.gg/Fp8WbUw4KB) |
+| Discord User | [tarikelertarnak](https://discord.com/users/1565472290236268605) |
+| E-posta | [tarikelertarnak@gmail.com](mailto:tarikelertarnak@gmail.com) |
+
+<div align="center">
+
+<a href="https://github.com/tarikelertarnak"><img src="https://img.shields.io/badge/GitHub-tarikelertarnak-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.instagram.com/tarikeler_tarnak/"><img src="https://img.shields.io/badge/Instagram-tarikeler__tarnak-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/tar%C4%B1k-eler-238698394/"><img src="https://img.shields.io/badge/LinkedIn-Tar%C4%B1k%20Eler-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.youtube.com/channel/UCuyBHNFeTvBkZryFRfk4CQg"><img src="https://img.shields.io/badge/YouTube-TARIKELER--TARNAK-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+<a href="https://discord.gg/Fp8WbUw4KB"><img src="https://img.shields.io/badge/Discord-Grup-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="https://discord.com/users/1565472290236268605"><img src="https://img.shields.io/badge/Discord-tarikelertarnak-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="mailto:tarikelertarnak@gmail.com"><img src="https://img.shields.io/badge/Email-tarikelertarnak%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+</div>
+
 ## 🛠️ Languages & tools
 
 <p align="center">
@@ -41,6 +65,17 @@
 
 See [all repositories](https://github.com/tarikelertarnak?tab=repositories) for more.
 
+## 🏆 Achievements
+
+[![Achievements](https://img.shields.io/badge/Achievements-Profile%20%E2%86%92-6f42c1?style=for-the-badge)](https://github.com/tarikelertarnak?tab=achievements)
+
+| Achievement | Tier | Progress |
+|---|---|---|
+| 🦈 Pull Shark | Gold x4 | 1024+ merged PR |
+| 💡 Galaxy Brain | Gold x4 | 32 accepted answers |
+| 🏃 Quickdraw | Earned | — |
+| 🎯 YOLO | Earned | — |
+
 ## 📊 GitHub stats
 
 <p align="center">
@@ -49,20 +84,8 @@ See [all repositories](https://github.com/tarikelertarnak?tab=repositories) for 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tarikelertarnak&theme=radical" height="170" />
   <img src="https://komarev.com/ghpvc/?username=tarikelertarnak&style=for-the-badge&color=6f42c1&label=Profile%20views" />
 </p>
-
-## 🏆 Achievements
-
-[![Achievements](https://img.shields.io/badge/Achievements-Profile%20%E2%86%92-6f42c1?style=flat-square)](https://github.com/tarikelertarnak?tab=achievements)
-
-## 📫 Contact
-
-<div align="center">
-  <a href="https://github.com/tarikelertarnak"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://tarikelertarnak.pages.dev"><img src="https://img.shields.io/badge/-Portfolio-1a5fb4?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-</div>
 
 ---
 
