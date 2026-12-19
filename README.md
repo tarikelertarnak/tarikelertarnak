@@ -74,6 +74,6 @@ See [all repositories](https://github.com/tarikelertarnak?tab=repositories) for 
 
 <div align="center">
 
-*⚡ Tarık Eler — always open to collaboration, ideas and new projects.*
+*⚡ Tarık Eler — always open to collaboration, ideas and open-source contributions, ideas and new projects.*
 
 </div>
