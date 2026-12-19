@@ -46,7 +46,7 @@
 | [🖥️ ActivaterWindows](https://github.com/tarikelertarnak/ActivaterWindows) | Terminal-based activation tool for Windows/Office | Batchfile |
 | [🌐 Tarnak-Site](https://github.com/tarikelertarnak/Tarnak-Site) | Personal portfolio, blog and admin panel | TypeScript |
 
-See [all repositories](https://github.com/tarikelertarnak?tab=repositories) for more.
+Browse \[all repositories\](https://github.com/tarikelertarnak?tab=repositories) for more.
 
 ## 📊 GitHub stats
 
