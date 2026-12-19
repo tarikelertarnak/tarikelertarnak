@@ -69,26 +69,15 @@ See [all repositories](https://github.com/tarikelertarnak?tab=repositories) for 
 
 [![Achievements](https://img.shields.io/badge/Achievements-Profile%20%E2%86%92-6f42c1?style=for-the-badge)](https://github.com/tarikelertarnak?tab=achievements)
 
-## 🤝 Pair Extraordinaire Progress
-
-| Level | Merged Co-author PRs | Status |
-|-------|---------------------|--------|
-| Start | 1 | ✅ |
-| Bronze x2 | 10 | ⬜ (9 left) |
-| Silver x3 | 24 | ⬜ |
-| **Gold x4** | **48** | 🎯 **Target** |
-
-*Goal: Gold x4 (48 merged co-author PRs) with [yeterliyas31](https://github.com/yeterliyas31).*
-
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tarikelertarnak&show_icons=true&theme=radical" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarikelertarnak&layout=compact&theme=radical" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tarikelertarnak&show_icons=true&theme=radical&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarikelertarnak&layout=compact&theme=radical&hide_border=true" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tarikelertarnak&style=for-the-badge&color=6f42c1&label=Profile%20views" />
+  <sub>Profile views counter removed — third-party badges count page loads, not unique visitors.</sub>
 </p>
 
 ---
