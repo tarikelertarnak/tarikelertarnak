@@ -69,13 +69,6 @@ See [all repositories](https://github.com/tarikelertarnak?tab=repositories) for 
 
 [![Achievements](https://img.shields.io/badge/Achievements-Profile%20%E2%86%92-6f42c1?style=for-the-badge)](https://github.com/tarikelertarnak?tab=achievements)
 
-| Achievement | Tier | Progress |
-|---|---|---|
-| 🦈 Pull Shark | Gold x4 | 1024+ merged PR |
-| 💡 Galaxy Brain | Gold x4 | 32 accepted answers |
-| 🏃 Quickdraw | Earned | — |
-| 🎯 YOLO | Earned | — |
-
 ## 📊 GitHub stats
 
 <p align="center">
