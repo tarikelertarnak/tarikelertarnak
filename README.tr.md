@@ -46,7 +46,7 @@
 | [🖥️ ActivaterWindows](https://github.com/tarikelertarnak/ActivaterWindows) | Windows/Office için terminal tabanlı aktivasyon aracı | Batchfile |
 | [🌐 Tarnak-Site](https://github.com/tarikelertarnak/Tarnak-Site) | Kişisel portfolyo, blog ve yönetim paneli | TypeScript |
 
-Daha fazlası için [tüm depolarıma](https://github.com/tarikelertarnak?tab=repositories) göz atabilirsin.
+Tüm projelerim için [tüm depolarıma](https://github.com/tarikelertarnak?tab=repositories) göz atabilirsin.
 
 ## 📊 GitHub istatistikleri
 
