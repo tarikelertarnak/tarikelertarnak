@@ -69,13 +69,6 @@ Daha fazlası için [tüm depolarda](https://github.com/tarikelertarnak?tab=repo
 
 [![Başarılar](https://img.shields.io/badge/Başarılar-Profil%20%E2%86%92-6f42c1?style=for-the-badge)](https://github.com/tarikelertarnak?tab=achievements)
 
-| Başarı | Seviye | İlerleme |
-|---|---|---|
-| 🦈 Pull Shark | Gold x4 | 1024+ merge edilmiş PR |
-| 💡 Galaxy Brain | Gold x4 | 32 kabul edilen cevap |
-| 🏃 Quickdraw | Kazanıldı | — |
-| 🎯 YOLO | Kazanıldı | — |
-
 ## 📊 GitHub istatistikleri
 
 <p align="center">
