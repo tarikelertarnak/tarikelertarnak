@@ -4,7 +4,7 @@
 
 **Tarnak** · Softwareentwickler · Türkei
 
-🇬🇧 [English](README.md) · 🇹🇷 [Türkçe](README.tr.md) · 🇩🇪 [Deutsch](README.de.md)
+🇬🇧 [English](README.en.md) · 🇹🇷 [Türkçe](README.tr.md) · 🇩🇪 [Deutsch](README.de.md)
 
 [![Follower](https://img.shields.io/github/followers/tarikelertarnak?label=Follower&style=social)](https://github.com/tarikelertarnak)
 [![Portfolio](https://img.shields.io/badge/Portfolio-tarikelertarnak.pages.dev-1a5fb4?style=flat-square)](https://tarikelertarnak.pages.dev)
