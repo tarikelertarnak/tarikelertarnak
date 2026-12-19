@@ -73,8 +73,8 @@ See [all repositories](https://github.com/tarikelertarnak?tab=repositories) for 
 
 | Level | Merged Co-author PRs | Status |
 |-------|---------------------|--------|
-| Start | 1 | ⬜ |
-| Bronze x2 | 10 | ⬜ |
+| Start | 1 | ✅ |
+| Bronze x2 | 10 | ⬜ (9 left) |
 | Silver x3 | 24 | ⬜ |
 | **Gold x4** | **48** | 🎯 **Target** |
 
