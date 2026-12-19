@@ -4,7 +4,7 @@
 
 **Tarnak** · Yazılım geliştirici · Türkiye
 
-🇬🇧 [English](README.md) · 🇹🇷 [Türkçe](README.tr.md) · 🇩🇪 [Deutsch](README.de.md)
+🇬🇧 [English](README.en.md) · 🇹🇷 [Türkçe](README.tr.md) · 🇩🇪 [Deutsch](README.de.md)
 
 [![Takipçi](https://img.shields.io/github/followers/tarikelertarnak?label=Takip%C3%A7i&style=social)](https://github.com/tarikelertarnak)
 [![Portfolyo](https://img.shields.io/badge/Portfolyo-tarikelertarnak.pages.dev-1a5fb4?style=flat-square)](https://tarikelertarnak.pages.dev)
@@ -46,7 +46,7 @@
 | [🖥️ ActivaterWindows](https://github.com/tarikelertarnak/ActivaterWindows) | Windows/Office için terminal tabanlı aktivasyon aracı | Batchfile |
 | [🌐 Tarnak-Site](https://github.com/tarikelertarnak/Tarnak-Site) | Kişisel portfolyo, blog ve yönetim paneli | TypeScript |
 
-Tüm projelerim için [tüm depolarıma](https://github.com/tarikelertarnak?tab=repositories) göz atabilirsin.
+Daha fazlası için [tüm depolarıma](https://github.com/tarikelertarnak?tab=repositories) göz atabilirsin.
 
 ## 📊 GitHub istatistikleri
 
