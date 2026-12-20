@@ -4,7 +4,7 @@
 
 **Tarnak** · Developer · Türkiye
 
-🇬🇧 [English](README.en.md) · 🇹🇷 [Türkçe](README.tr.md) · 🇩🇪 [Deutsch](README.de.md)
+<img src="https://flagcdn.com/w20/gb.png" alt="EN" width="20" /> [English](README.en.md) · <img src="https://flagcdn.com/w20/tr.png" alt="TR" width="20" /> [Türkçe](README.tr.md) · <img src="https://flagcdn.com/w20/de.png" alt="DE" width="20" /> [Deutsch](README.de.md)
 
 [![Followers](https://img.shields.io/github/followers/tarikelertarnak?label=Followers&style=social)](https://github.com/tarikelertarnak)
 [![Portfolio](https://img.shields.io/badge/Portfolio-tarikelertarnak.pages.dev-1a5fb4?style=flat-square)](https://tarikelertarnak.pages.dev)
